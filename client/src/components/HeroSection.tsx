@@ -21,9 +21,8 @@ function HeroSection() {
         </h1>
 
         <p className="text-slate-600 text-base md:text-lg leading-relaxed mt-6 max-w-xl">
-          Stop guessing what went wrong. BugRepro helps developers
-          investigate errors, discover possible causes and create
-          reproducible test cases with AI.
+          Bring bug reports, logs and source-code context together to turn
+          scattered clues into a focused investigation.
         </p>
 
         {/* Buttons */}
@@ -36,10 +35,10 @@ function HeroSection() {
           </a>
 
           <a
-            href="#how-it-works"
+            href="#features"
             className="border border-slate-300 text-slate-800 px-7 py-3.5 rounded-full font-semibold hover:bg-slate-100 transition"
           >
-            See How It Works →
+            Explore Features →
           </a>
         </div>
 
